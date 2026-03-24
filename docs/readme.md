@@ -1,5 +1,7 @@
 # PypiSearch: Native Python Web Crawler & Search Engine
 
+**Repository Link:** [https://github.com/USERNAME/REPO_NAME](https://github.com/USERNAME/REPO_NAME)
+
 ## Overview
 PypiSearch is a fully functional web crawler and real-time search engine built *entirely from scratch* using native Python libraries (`urllib`, `html.parser`, `threading`, `queue`). It avoids high-level frameworks like Scrapy or BeautifulSoup to demonstrate a deep understanding of concurrent system architecture, thread safety, and heuristic-based search relevancy.
 

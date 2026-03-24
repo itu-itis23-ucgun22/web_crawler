@@ -2,10 +2,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Database and Logs (Should NOT be uploaded to GitHub)
-data/
-crawler_db.json
+# Logs and Legacy Database (Should NOT be uploaded to GitHub)
+data/logs/
 crawler_errors.log
+crawler_db.json
 
 # Virtual environments
 venv/

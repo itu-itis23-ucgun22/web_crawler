@@ -11,10 +11,10 @@ import time
 
 import shared
 
-# Resolves accurately to /ai_aided/data/crawler_db.json
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+# Resolves accurately to /ai_aided/data/storage/p.data
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "storage")
 os.makedirs(DATA_DIR, exist_ok=True)
-DB_FILE = os.path.join(DATA_DIR, "crawler_db.json")
+DB_FILE = os.path.join(DATA_DIR, "p.data")
 
 def load_data():
     """Load the inverted index, visited URLs, and queue from disk if present."""
