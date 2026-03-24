@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and Logs (Should NOT be uploaded to GitHub)
+data/
+crawler_db.json
+crawler_errors.log
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+.cursorrules
+.windsurfrules
