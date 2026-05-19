@@ -49,11 +49,11 @@ def main():
     engine = searcher.QueryEngine()
     
     # 7. Start the modern Web Server UI
-    web_thread = web_server.WebServerThread(engine_instance=engine, port=8080)
+    web_thread = web_server.WebServerThread(engine_instance=engine, port=8002)
     web_thread.start()
     
     print("\n✅ Engine is actively running in the background.")
-    print("👉 Open your browser to: http://localhost:8080")
+    print("👉 Open your browser to: http://localhost:8002")
     print("Press Ctrl+C in this terminal to safely shutdown and save.")
     
     # 8. Main thread stays alive to handle safely shutting down via Ctrl+C
@@ -69,3 +69,5 @@ if __name__ == "__main__":
         storage.save_data()
         print("Data safely stored! Goodbye.")
         sys.exit(0)
+
+

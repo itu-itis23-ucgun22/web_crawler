@@ -127,7 +127,7 @@ class CrawlerHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         pass
 
 
-def start_server(engine_instance, port=8000):
+def start_server(engine_instance, port=8002):
     CrawlerHTTPRequestHandler.engine = engine_instance
     # Allow port reuse
     socketserver.TCPServer.allow_reuse_address = True
@@ -136,7 +136,7 @@ def start_server(engine_instance, port=8000):
         httpd.serve_forever()
 
 class WebServerThread(threading.Thread):
-    def __init__(self, engine_instance, port=8000):
+    def __init__(self, engine_instance, port=8002):
         super().__init__()
         self.daemon = True
         self.engine_instance = engine_instance
